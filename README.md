@@ -30,8 +30,8 @@ Console.WriteLine("Латышева. Группа крови 1");
 
 
 ### Пример работы: 
-![Пример работы кода](primer.png "пример работы кода")
+![Пример работы кода](Рисунок1.png "пример работы кода")
 
 ## Авторы
 
-* **Латышева Анна** - *Initial work* - [Latesheva]https://github.com/lateshevazamt/GIT_PR12_Latesheva.git  "Моя страница GitHub")
+* **Латышева Анна** - *Initial work* - [Latesheva](https://github.com/GIT_PR12_Latesheva "Моя страница GitHub")

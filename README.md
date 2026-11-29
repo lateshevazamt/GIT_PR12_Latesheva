@@ -34,4 +34,4 @@ Console.WriteLine("Латышева. Группа крови 1");
 
 ## Авторы
 
-* **Латышева Анна** - *Initial work* - [lissk](https://github.com/liss-wz "Моя страница GitHub")
+* **Латышева Анна** - *Initial work* - [Latesheva]https://github.com/lateshevazamt/GIT_PR12_Latesheva.git  "Моя страница GitHub")

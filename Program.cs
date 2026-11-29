@@ -10,7 +10,7 @@ namespace PR
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Латышева. Группа крови 3");
+            Console.WriteLine("Латышева. Группа крови 1");
         }
     }
 }
